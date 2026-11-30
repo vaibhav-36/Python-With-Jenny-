@@ -1,0 +1,105 @@
+Bitwise Operators in Python – Simple Notes
+1. What are Bitwise Operators?
+
+Bitwise operators work on the binary form of numbers (0s and 1s).
+
+They perform operations on individual bits.
+
+Example:
+
+Decimal 5 = Binary 0101
+Decimal 3 = Binary 0011
+2. Types of Bitwise Operators
+
+Python has 6 bitwise operators:
+
+Operator	Name	Meaning
+&	AND	Gives 1 if both bits are 1
+|	OR	Gives 1 if at least one bit is 1
+^	XOR	Gives 1 if bits are different
+~	NOT	Changes 0 to 1 and 1 to 0
+<<	Left Shift	Moves bits to the left
+>>	Right Shift	Moves bits to the right
+3. Examples of Bitwise Operators
+1. Bitwise AND (&)
+python
+a = 5
+b = 3
+print(a & b)
+
+
+Output: 1
+
+2. Bitwise OR (|)
+python
+a = 5
+b = 3
+print(a | b)
+
+
+Output: 7
+
+3. Bitwise XOR (^)
+
+Gives 1 when both bits are different.
+
+python
+a = 5
+b = 3
+print(a ^ b)
+
+
+Output: 6
+
+4. Bitwise NOT (~)
+
+Changes the bits of a number.
+
+Formula: ~n = -(n + 1)
+
+python
+print(~5)
+
+
+Output: -6
+
+5. Left Shift (<<)
+
+Moves bits to the left.
+
+python
+print(3 << 2)
+
+
+Output: 12
+
+Shortcut: Multiply by 2ⁿ.
+
+6. Right Shift (>>)
+
+Moves bits to the right.
+
+python
+print(10 >> 2)
+
+
+Output: 2
+
+Shortcut: Divide by 2ⁿ and take the floor value.
+
+4. Important Exam Points
+Bitwise operators work on integer values.
+& means AND, | means OR, and ^ means XOR.
+~5 gives -6.
+5 ^ 5 gives 0.
+5 ^ 0 gives 5.
+Left shift (<<) multiplies by powers of 2.
+Right shift (>>) divides by powers of 2 (floor value).
+Using bitwise operators with floats gives a TypeError.
+5. Difference Between Logical and Bitwise Operators
+Logical Operators	Bitwise Operators
+and, or, not	&, |, ^, ~
+Work with conditions	Work with binary bits
+Example: True and False	Example: 5 & 3
+
+Remember: Logical operators work with conditions, while bitwise operators work with binary numbers.
