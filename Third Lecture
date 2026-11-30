@@ -1,0 +1,309 @@
+Lecture Notes & Study Summary – Python Full Course (Lecture 3)
+
+
+Lecture Overview: This lecture explains how to download and install Python and PyCharm on a computer. It teaches how to set up a Python programming environment, configure the system PATH, and write and run Python programs using PyCharm.
+
+1. Key Concepts & Environment Setup
+
+To write and run Python programs on a computer, we need two important things:
+
+Python Interpreter
+IDE (Integrated Development Environment)
+
+Both work together to help us write and execute Python programs.
+
+1.1 Two-Part Development Setup
+Python Interpreter: It is the main software required to run Python programs. It reads Python code and executes it.
+IDE: It is a software application that provides a place to write, edit, test, and run Python programs.
+
+Important: Installing only PyCharm is not enough. We must install Python first because PyCharm needs the Python Interpreter to run programs.
+
+1.2 System PATH Configuration
+
+PATH is a system setting that helps the computer find installed programs.
+
+When we add Python to PATH during installation, we can run Python commands from any folder using Command Prompt or Terminal.
+
+For example:
+
+bash
+python --version
+
+
+This command displays the installed Python version.
+
+1.3 Interpreter vs IDE
+For writing and testing small Python commands, we can use Python IDLE.
+For developing bigger projects with multiple files, we can use an IDE such as PyCharm.
+1.4 Virtual Environment (venv)
+
+A virtual environment is a separate space created for a Python project.
+
+It helps manage different libraries and packages for different projects.
+
+Example: If two projects need different versions of the same library, virtual environments help keep their requirements separate.
+
+PyCharm can automatically create a virtual environment when we create a new project.
+
+2. Important Definitions
+2.1 Python Interpreter
+
+A Python Interpreter is the main software that reads and executes Python code.
+
+It allows the computer to run Python programs saved with the .py extension.
+
+2.2 IDLE (Integrated Development and Learning Environment)
+
+IDLE is a basic Python editor and interactive shell that comes automatically with the standard Python installation.
+
+It is useful for beginners to write and test small Python programs.
+
+2.3 IDE (Integrated Development Environment)
+
+An IDE is software that provides all the important tools needed for programming in one place.
+
+It usually includes:
+
+Code editor
+Syntax highlighting
+Auto-completion
+Debugging tools
+Terminal
+Project management
+
+Examples: PyCharm, VS Code, and Spyder.
+
+2.4 PyCharm Community Edition
+
+PyCharm Community Edition is a free Python IDE developed by JetBrains.
+
+It helps programmers write, edit, manage, and run Python programs easily.
+
+It is suitable for beginners and students learning Python.
+
+2.5 PATH Environment Variable
+
+PATH is a system variable that stores the locations of installed programs.
+
+It helps the operating system find and run programs without requiring their complete installation path.
+
+Adding Python to PATH allows us to use Python commands directly from Command Prompt.
+
+3. Step-by-Step Installation of Python and PyCharm
+
+The lecture explains how to install Python 3.10.6 and PyCharm Community Edition on Windows.
+
+Step 1: Download Python 3.10.6
+Open your web browser.
+Visit the official Python website: https://www.python.org
+Go to the Downloads section.
+Find Python version 3.10.6.
+Download the 64-bit Windows installer.
+Step 2: Install Python and Add It to PATH
+Open the downloaded Python installer.
+On the first installation screen, find the option Add Python 3.10 to PATH.
+Tick the checkbox.
+Click on Install Now.
+Wait for the installation to complete.
+
+Important: Always select the Add Python to PATH option before installing Python. This makes it easier to run Python commands from Command Prompt.
+
+Step 3: Verify Python Installation
+
+After installing Python, check whether it is working correctly.
+
+Open Windows Start Menu.
+Search for Command Prompt or type cmd.
+Open Command Prompt.
+Type the following command:
+bash
+python --version
+
+
+Expected Output:
+
+text
+Python 3.10.6
+
+
+If this version appears, Python has been installed successfully.
+
+You can also open IDLE from the Start Menu to test Python.
+
+Step 4: Download PyCharm
+Open your web browser.
+Visit the official website: https://www.jetbrains.com/pycharm/
+Download PyCharm.
+Select the Community Edition, which is free.
+
+Important: Beginners can use the free Community Edition. There is no need to purchase the Professional Edition for basic Python learning.
+
+Step 5: Install and Configure PyCharm
+Open the downloaded PyCharm installer.
+Follow the installation instructions.
+Select additional options if required, such as creating a desktop shortcut.
+Complete the installation.
+Open PyCharm.
+Click on New Project.
+Select the location where you want to save your project.
+Choose the installed Python Interpreter as the base interpreter.
+Create the project.
+
+Now PyCharm is ready to write and run Python programs.
+
+4. Practical Examples – Testing Python Installation
+4.1 Command Prompt Example
+
+To check the installed Python version, type:
+
+bash
+python --version
+
+
+Output:
+
+text
+Python 3.10.6
+
+
+This confirms that Python is installed and the PATH setting is working correctly.
+
+Note: If Python was not added to PATH, Command Prompt may show an error such as:
+
+text
+'python' is not recognized as an internal or external command.
+
+4.2 IDLE Interactive Mode Example
+
+When we open Python IDLE, we see the following symbol:
+
+python
+>>>
+
+
+This is called the Python prompt.
+
+Now type:
+
+python
+print("Hello")
+
+
+Output:
+
+text
+Hello
+
+
+This shows that Python is working correctly.
+
+4.3 Running a Python Program in PyCharm
+
+Follow these steps:
+
+Open PyCharm.
+Create a new Python project.
+Create a new Python file named first.py.
+Write the following code:
+python
+print("Welcome to Python")
+
+Click the green Run button to execute the program.
+
+You can also use the keyboard shortcut Shift + F10.
+
+Output:
+
+text
+Welcome to Python
+
+
+The output will appear in the Run console at the bottom of PyCharm.
+
+5. Exam, Lab & Viva Important Questions
+
+Students preparing for practical exams, university exams, and viva should understand these questions.
+
+Q1. What is the difference between Python Interpreter and IDE?
+
+Answer:
+
+Python Interpreter: It is the software that reads and executes Python programs.
+IDE: It is a software application that provides tools to write, edit, test, debug, and run programs.
+
+Examples:
+
+Python Interpreter: Python runtime.
+IDE: PyCharm, VS Code, and Spyder.
+
+IDLE is a basic editor and interactive shell included with Python.
+
+Q2. Why is adding Python to PATH important?
+
+Answer:
+
+Adding Python to PATH helps the computer find Python easily.
+
+It allows us to run Python commands from any folder in Command Prompt without typing the complete installation location.
+
+For example:
+
+bash
+python --version
+
+Q3. What is the file extension of Python programs?
+
+Answer:
+
+The standard file extension of Python programs is .py.
+
+Example:
+
+text
+first.py
+
+Q4. Name some popular Python IDEs and code editors.
+
+Answer:
+
+Some popular Python development tools are:
+
+PyCharm
+Visual Studio Code (VS Code)
+IDLE
+Spyder
+Jupyter Notebook
+Q5. What is PyCharm Community Edition?
+
+Answer:
+
+PyCharm Community Edition is a free Python IDE developed by JetBrains. It provides tools to write, edit, manage, and run Python programs.
+
+Q6. What is a Virtual Environment?
+
+Answer:
+
+A virtual environment is a separate environment created for a Python project. It helps manage project-specific libraries and packages without affecting other projects.
+
+6. Important Points to Remember
+Python Interpreter is required to execute Python programs.
+An IDE provides tools to write and manage programs.
+Python IDLE comes automatically with the standard Python installation.
+PyCharm Community Edition is free to use.
+Always select Add Python to PATH during Python installation.
+The command python --version checks the installed Python version.
+Python files use the .py extension.
+PyCharm is developed by JetBrains.
+A virtual environment keeps project libraries separate.
+print("Hello") can be used to test whether Python is working.
+Shift + F10 is the shortcut to run a program in PyCharm.
+Popular Python development tools include PyCharm, VS Code, IDLE, Spyder, and Jupyter Notebook.
+Final Summary
+
+In this lecture, we learned how to download and install Python 3.10.6 and PyCharm Community Edition.
+
+We also understood the difference between a Python Interpreter and an IDE, the importance of adding Python to PATH, and how to check whether Python is installed correctly.
+
+Finally, we learned how to write and run our first Python program using IDLE and PyCharm.
+
+Remember: Before learning Python programming, make sure Python is installed correctly on your computer and PyCharm is ready to use. These tools will help you write, test, and execute Python programs easily.
