@@ -1,0 +1,112 @@
+Python Full Course – Lecture P_14
+Operators in Python: Arithmetic Operators
+
+Instructor: Jenny's Lectures CS IT
+
+1. Important Definitions
+Operator: A symbol used to perform an operation. Example: +, -, *.
+Operand: The values on which an operator works. Example: In 5 + 2, 5 and 2 are operands.
+Expression: A combination of values and operators that gives a result. Example: 5 + 2 = 7.
+2. Types of Operators in Python
+
+Python has seven main types of operators:
+
+Arithmetic Operators
+Assignment Operators
+Comparison Operators
+Logical Operators
+Bitwise Operators
+Identity Operators
+Membership Operators
+3. Arithmetic Operators
+
+Arithmetic operators are used to perform mathematical calculations.
+
+Operator	Name	Example	Output
++	Addition	5 + 2	7
+-	Subtraction	5 - 2	3
+*	Multiplication	5 * 2	10
+/	Division	5 / 2	2.5
+//	Floor Division	5 // 2	2
+%	Modulus (Remainder)	5 % 2	1
+**	Power	2 ** 3	8
+
+Important:
+
+/ always gives a float result.
+// gives the floor value.
+% gives the remainder.
+** is used to calculate powers.
+4. Operator Precedence (Order of Operations)
+
+When an expression has multiple operators, Python follows this order:
+
+Priority	Operators	Order
+1	()	First
+2	**	Right to Left
+3	*, /, //, %	Left to Right
+4	+, -	Left to Right
+
+Example:
+
+python
+print(5 + 2 * 3 - 1 + 10 / 5)
+
+
+Output: 12.0
+
+Multiplication and division are performed before addition and subtraction.
+
+5. BMI Calculator – Practical Example
+
+Formula:
+
+BMI = Weight / (Height × Height)
+
+Python Program:
+
+python
+weight = input("Enter weight in kg: ")
+height = input("Enter height in meters: ")
+
+bmi = int(weight) / float(height) ** 2
+print(int(bmi))
+
+
+This program takes weight and height from the user and calculates BMI.
+
+6. Important Exam Points
+2 ** 3 ** 2 gives 512 because power works from right to left.
+10 / 2 gives 5.0, not 5.
+5 // 2 gives 2.
+-5 // 2 gives -3.
+Division by zero causes ZeroDivisionError.
+Operators with equal priority are generally evaluated from left to right, except power (**).
+5 % 2 gives 1 because 1 is the remainder.
+7. Important Exam & Viva Questions
+
+Q1. What are arithmetic operators?
+
+Operators used to perform mathematical calculations.
+
+Q2. What is the difference between / and //?
+
+/ gives normal division, while // gives floor division.
+
+Q3. What is the use of %?
+
+It returns the remainder after division.
+
+Q4. What is the use of **?
+
+It is used to calculate powers.
+
+Q5. What happens when we divide a number by zero?
+
+Python raises a ZeroDivisionError.
+
+Final Summary
+
+In this lecture, we learned about the seven types of Python operators and the seven arithmetic operators. We also learned operator precedence, associativity and how to create a BMI calculator.
+
+Remember: Learn all seven arithmetic operators and their outputs because they are important for exams and coding practice.
