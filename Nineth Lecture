@@ -1,0 +1,634 @@
+Lecture Notes & Study Summary – Python Full Course (Lecture P_09 – Exercise 2)
+
+Topic: Program to Swap Two Numbers in Python
+Instructor: Jenny's Lectures CS IT
+Prerequisites: input(), print(), Variables and Assignment (Lectures P_06–P_08)
+
+Lecture Overview: This lecture teaches how to write a Python program to swap two numbers. Swapping means exchanging the values of two variables. We learn how to take values from the user, use a third variable to exchange them, and display the final result. We also understand why direct reassignment does not work and explore other methods of swapping values in Python.
+
+1. Problem Statement & Main Objective
+
+The main objective of this program is to take two values from the user and exchange their values.
+
+For example:
+
+Variable a contains 10.
+Variable b contains 20.
+
+After swapping:
+
+Variable a should contain 20.
+Variable b should contain 10.
+
+Before Swapping:
+
+text
+a = 10
+b = 20
+
+
+After Swapping:
+
+text
+a = 20
+b = 10
+
+
+This process is called Swapping of Two Numbers.
+
+Real-Life Example: Two Glasses
+
+Imagine two glasses:
+
+Glass A contains water.
+Glass B contains milk.
+
+We want to exchange the contents of both glasses without mixing them.
+
+For this, we need a third empty glass.
+
+Step 1: Pour water from Glass A into the empty Glass C.
+
+Step 2: Pour milk from Glass B into Glass A.
+
+Step 3: Pour water from Glass C into Glass B.
+
+Now the contents of Glass A and Glass B have been exchanged.
+
+In the same way, Python uses a third variable called temp to swap two values safely.
+
+2. Important Definitions & Concepts
+2.1 Swapping
+
+Swapping means exchanging the values of two variables.
+
+Example:
+
+Before swapping:
+
+python
+a = 10
+b = 20
+
+
+After swapping:
+
+python
+a = 20
+b = 10
+
+2.2 Variable Assignment (=)
+
+The assignment operator = is used to assign a value to a variable.
+
+The value on the right side is stored in the variable on the left side.
+
+Example:
+
+python
+a = 10
+b = 20
+
+
+Here:
+
+a stores 10.
+b stores 20.
+
+If we write:
+
+python
+a = b
+
+
+The value of b is assigned to a. The previous value of a is replaced.
+
+2.3 Temporary Variable (temp)
+
+A temporary variable is an extra variable used to store a value temporarily.
+
+It helps us save the original value of a variable before replacing it.
+
+Example:
+
+python
+temp = a
+
+
+Here, the original value of a is stored in temp so that we can use it later.
+
+2.4 input() Function
+
+The input() function is used to take information from the user through the keyboard.
+
+Example:
+
+python
+a = input("Enter value of a: ")
+
+
+The entered value is stored in variable a.
+
+Important: The input() function always returns a string (str), even if the user enters a number.
+
+2.5 String Concatenation (+) and Comma (,) in print()
+
+Both + and , can be used to display multiple values, but they work differently.
+
+Using + Operator:
+
+The + operator joins strings without automatically adding spaces.
+
+python
+a = "10"
+print("a = " + a)
+
+
+Output:
+
+text
+a = 10
+
+
+Using Comma:
+
+The comma separates values and automatically adds a space between them.
+
+python
+a = 10
+print("a =", a)
+
+
+Output:
+
+text
+a = 10
+
+
+Important: The comma is useful when printing different data types, such as strings and integers.
+
+3. Why Does Direct Reassignment Fail?
+
+A common beginner mistake is trying to swap two variables directly without using a temporary variable.
+
+Incorrect Code:
+
+python
+a = input("Enter value of a = ")
+b = input("Enter value of b = ")
+
+a = b
+b = a
+
+print("a = " + a)
+print("b = " + b)
+
+
+Suppose the user enters:
+
+text
+a = 1
+b = 2
+
+
+Let's understand what happens.
+
+Step 1:
+
+python
+a = b
+
+
+Now a becomes 2. Its original value 1 is lost.
+
+Step 2:
+
+python
+b = a
+
+
+Now b also becomes 2 because the new value of a is 2.
+
+Output:
+
+text
+a = 2
+b = 2
+
+
+Why is this wrong?
+
+The original value of a is lost when we write a = b.
+
+Therefore, both variables end up storing the same value.
+
+Remember: Before replacing a variable's value, save its original value in a temporary variable.
+
+4. Correct Method – Using a Third Variable (temp)
+
+The easiest method to swap two values is by using a third variable called temp.
+
+Python Program
+python
+# Taking input from the user
+a = input("Enter value of a = ")
+b = input("Enter value of b = ")
+
+# Swapping values using temp
+temp = a
+a = b
+b = temp
+
+# Displaying swapped values
+print("a = " + a)
+print("b = " + b)
+
+Output
+
+Suppose the user enters 10 and 20.
+
+text
+Enter value of a = 10
+Enter value of b = 20
+a = 20
+b = 10
+
+Explanation of the Program
+
+Step 1: Take input from the user.
+
+python
+a = input("Enter value of a = ")
+b = input("Enter value of b = ")
+
+
+The program takes two values and stores them in variables a and b.
+
+Step 2: Store the value of a in temp.
+
+python
+temp = a
+
+
+The original value of a is saved in temp.
+
+Step 3: Assign the value of b to a.
+
+python
+a = b
+
+
+Now a receives the original value of b.
+
+Step 4: Assign the value of temp to b.
+
+python
+b = temp
+
+
+Now b receives the original value of a, which was saved in temp.
+
+Step 5: Display the swapped values.
+
+python
+print("a = " + a)
+print("b = " + b)
+
+
+The program displays the exchanged values.
+
+5. Dry Run – Step-by-Step Explanation
+
+A dry run means checking a program step by step to understand how the values of variables change during execution.
+
+Suppose:
+
+text
+a = 10
+b = 20
+
+
+Let's see what happens during swapping.
+
+Step	Statement	Value of a	Value of b	Value of temp
+Initial	Input values	10	20	Not assigned
+Step 1	temp = a	10	20	10
+Step 2	a = b	20	20	10
+Step 3	b = temp	20	10	10
+
+Final Result:
+
+text
+a = 20
+b = 10
+
+
+Now both variables have successfully exchanged their original values.
+
+6. Alternative Methods of Swapping in Python
+
+Apart from using a third variable, Python provides other methods to swap two values.
+
+Method 1: Using a Third Variable
+
+This is the method taught in the lecture.
+
+Code:
+
+python
+temp = a
+a = b
+b = temp
+
+
+Explanation: We temporarily save the value of a in temp and then exchange the values.
+
+Advantages:
+
+Easy to understand.
+Works with strings, integers, and other data types.
+Useful for beginners.
+Method 2: Using Tuple Unpacking
+
+Python allows us to swap two variables in a single line without using a third variable.
+
+Code:
+
+python
+a, b = b, a
+
+
+Example:
+
+python
+a = 10
+b = 20
+
+a, b = b, a
+
+print("a =", a)
+print("b =", b)
+
+
+Output:
+
+text
+a = 20
+b = 10
+
+
+Explanation: Python first evaluates the values on the right side and then assigns them to the variables on the left side.
+
+This is one of the easiest and most common ways to swap values in Python.
+
+Method 3: Using Arithmetic Operators
+
+We can also swap two numbers using addition and subtraction without a third variable.
+
+Code:
+
+python
+a = 10
+b = 20
+
+a = a + b
+b = a - b
+a = a - b
+
+print("a =", a)
+print("b =", b)
+
+
+Output:
+
+text
+a = 20
+b = 10
+
+
+Explanation:
+
+a = a + b → a becomes 30.
+b = a - b → b becomes 10.
+a = a - b → a becomes 20.
+
+Important: This method works with numeric values, not strings. If using input(), convert the values using int() or float() first.
+
+Method 4: Using Bitwise XOR Operator
+
+Python also supports swapping two integers using the XOR (^) operator.
+
+Code:
+
+python
+a = 10
+b = 20
+
+a = a ^ b
+b = a ^ b
+a = a ^ b
+
+print("a =", a)
+print("b =", b)
+
+
+Output:
+
+text
+a = 20
+b = 10
+
+
+Explanation: The XOR operator performs a bitwise operation on integers. It allows us to exchange two integer values without using an additional variable.
+
+Important: This method works with integers only and is less beginner-friendly.
+
+7. Exam & Viva Important Questions
+Q1. What is swapping in Python?
+
+Answer: Swapping means exchanging the values of two variables.
+
+For example, if a = 10 and b = 20, after swapping, a = 20 and b = 10.
+
+Q2. What is a temporary variable?
+
+Answer: A temporary variable is an extra variable used to store a value temporarily so that the original value is not lost during swapping.
+
+Example:
+
+python
+temp = a
+
+Q3. Why do we need a third variable to swap two numbers?
+
+Answer: We use a third variable to save the original value of one variable before it gets replaced by another value.
+
+Without saving the original value, it may be lost during swapping.
+
+Q4. What happens if we write a = b and then b = a?
+
+Answer: Both variables will contain the same value because the original value of a is lost after executing a = b.
+
+Example:
+
+python
+a = 5
+b = 9
+
+a = b
+b = a
+
+print(a, b)
+
+
+Output:
+
+text
+9 9
+
+Q5. How can we swap two numbers without using a third variable?
+
+Answer: We can use tuple unpacking.
+
+python
+a, b = b, a
+
+
+This exchanges both values in a single line.
+
+Q6. Which swapping method is easiest in Python?
+
+Answer: Tuple unpacking is the easiest and most common Python method.
+
+python
+a, b = b, a
+
+
+However, the third-variable method is useful for understanding how swapping works internally.
+
+Q7. What is the difference between + and , in the print() function?
+
+Answer:
+
++ joins strings together. It does not automatically add spaces.
+, separates values and automatically adds spaces between the displayed values.
+
+Example:
+
+python
+print("Age = " + str(20))
+print("Age =", 20)
+
+
+Both produce:
+
+text
+Age = 20
+Age = 20
+
+Q8. Why does input() return a string?
+
+Answer: In Python 3, the input() function always accepts user input as text. Therefore, even if the user enters a number, Python stores it as a string.
+
+Q9. Why does print("Value: " + a) give a TypeError when a is an integer?
+
+Answer: The + operator cannot directly join a string and an integer.
+
+We can solve this by using str() or by using a comma.
+
+Correct Examples:
+
+python
+print("Value: " + str(a))
+
+
+Or:
+
+python
+print("Value:", a)
+
+8. Quick Practice Questions
+Question 1: Predict the Output
+
+What will be the output of this program?
+
+python
+a = 5
+b = 9
+
+a = b
+b = a
+
+print(a, b)
+
+
+Answer:
+
+text
+9 9
+
+
+Reason: The original value of a is lost when a = b is executed.
+
+Question 2: Identify the Error
+
+Why does this program give an error?
+
+python
+a = int(input("Enter number: "))
+print("Value: " + a)
+
+
+Answer: It gives a TypeError because a is an integer and "Value: " is a string. Python cannot directly concatenate them.
+
+Correct Code:
+
+python
+a = int(input("Enter number: "))
+print("Value:", a)
+
+Question 3: Which Method Can Swap Strings and Integers Without a Third Variable?
+
+Answer: Tuple unpacking.
+
+python
+a, b = b, a
+
+
+It works with both strings and integers.
+
+9. Important Points to Remember
+Swapping means exchanging the values of two variables.
+A temporary variable is used to save the original value during swapping.
+Direct reassignment does not swap values correctly.
+Always save the original value before overwriting a variable.
+The correct order of the third-variable method is:
+temp = a
+a = b
+b = temp
+The input() function always returns a string.
+Use int() or float() when numeric calculations are required.
+The + operator joins strings without automatically adding spaces.
+The comma in print() can display different data types together.
+Tuple unpacking allows swapping in a single line.
+Arithmetic swapping works with numbers.
+XOR swapping works with integers.
+Changing only the printed output does not actually swap the values stored in variables.
+The order of statements is very important in a swapping program.
+Final Summary
+
+In this lecture, we learned how to write a Python program to swap two numbers.
+
+We understood why direct reassignment does not work and how to use a third variable called temp to exchange values safely.
+
+We also explored other methods, such as tuple unpacking, arithmetic operators, and the XOR operator.
+
+The most important method for beginners is:
+
+python
+temp = a
+a = b
+b = temp
+
+
+Remember: Always save the original value before replacing it. This is the basic logic behind swapping two variables in Python.
