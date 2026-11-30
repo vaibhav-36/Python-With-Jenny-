@@ -1,0 +1,82 @@
+Python Full Course – Lecture P_13 (Exercise #3)
+Program to Add Digits of a Number
+
+Instructor: Jenny's Lectures CS IT
+
+1. Problem Statement
+
+Write a Python program that takes a two-digit number from the user, adds its two digits and prints the result.
+
+Example:
+
+Input: 35
+
+Output: 8 (3 + 5 = 8)
+
+2. Important Concepts
+input(): Takes input from the user. It always returns a string.
+String Indexing: Used to access individual characters. Indexing starts from 0.
+int(): Converts a string into an integer.
+Type Casting: Changing one data type into another.
+TypeError: Occurs when we perform an operation using incompatible data types.
+3. Python Program
+python
+number = input("Enter a two digit number: ")
+
+first_digit = number[0]
+second_digit = number[1]
+
+result = int(first_digit) + int(second_digit)
+
+print(result)
+
+4. Step-by-Step Explanation
+
+Suppose the user enters 35.
+
+Step	Operation	Result
+1	Take input	"35"
+2	number[0]	"3"
+3	number[1]	"5"
+4	Convert into integers	3 and 5
+5	Add both digits	3 + 5 = 8
+
+Final Output: 8
+
+5. Common Mistakes
+Forgetting int() gives string concatenation instead of addition.
+Converting the number into an integer before indexing causes a TypeError.
+Entering a single-digit number causes an IndexError.
+Adding a string and integer using + causes a TypeError.
+Entering letters instead of numbers causes a ValueError.
+6. Important Exam & Viva Questions
+
+Q1. What is string indexing?
+
+Accessing individual characters using index numbers starting from 0.
+
+Q2. Why do we use int()?
+
+To convert a string into an integer.
+
+Q3. Why don't we use input() directly for addition?
+
+Because input() returns a string, not an integer.
+
+Q4. What is the output of "3" + "5"?
+
+Output: 35 (string concatenation).
+
+Q5. What is the output of int("3") + int("5")?
+
+Output: 8 (integer addition).
+
+7. Important Points to Remember
+input() always returns a string.
+Indexing starts from 0.
+Use int() to convert digits into integers.
+Use + to add the converted numbers.
+Keep the input as a string until you extract its digits.
+Final Summary
+
+In this exercise, we learned how to take a two-digit number, extract its digits using string indexing, convert them into integers and calculate their sum.
