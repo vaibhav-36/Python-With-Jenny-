@@ -1,0 +1,55 @@
+Python Full Course · Lecture P_05 Study Notes
+
+Coding Exercises for Beginners in Python – Exercise #1
+Source: Jenny's Lectures CS IT (YouTube)  |  Topic: Console Output & Nested Quotes in print()
+
+1. Lecture Overview & Problem Statement
+This coding exercise reinforces foundational Python output concepts introduced in the previous session on the print() function. The objective is to write a Python program that prints three exact lines of text to the console, including nested quotation marks around a string literal inside the final line.
+
+Required Console Output (Exact Target):
+
+First Program - Python print function
+It is declared like this :
+print('what to print')
+2. Key Definitions & Foundational Concepts
+print() Function: A built-in Python function used to send specified text, numbers, or objects to the standard output device (the console/terminal). By default, each call to print() automatically appends a newline character (\n) at the end, moving the cursor to the next line.
+String Literal: A sequence of characters enclosed within matching single quotes ('...') or double quotes ("..."). Python treats both single and double quotes identically when defining strings.
+Nested Quotes (Quotes Inside Quotes): When a string itself must display quotation marks as part of its output, the outer delimiters and inner quotation marks must be managed carefully so the Python interpreter knows where the string starts and ends.
+SyntaxError: An exception raised by the Python parser when code violates the grammatical rules of the Python language—for example, unmatched quotation marks or invalid string boundaries.
+3. Step-by-Step Analysis & Solution Approaches
+Why Matching Outer and Inner Quotes Fails
+A common beginner mistake on the third line is wrapping the entire string in single quotes while also using single quotes inside the string:
+
+# INCORRECT CODE — Causes SyntaxError
+print('print('what to print')')
+Python Programming · Lecture P_05 Notes
+Page 1 of 3
+Explanation: Python reads from left to right. It sees the opening ' before print( and matches it with the ' right before what, concluding the string early. The remaining characters (what to print')) are treated as invalid Python syntax, resulting in SyntaxError: invalid syntax. Perhaps you forgot a comma?.
+
+Approach 1: Mixing Single and Double Quotes (Recommended)
+To print single quotes inside a string, enclose the outer string in double quotes ("..."). Conversely, to print double quotes inside a string, enclose the outer string in single quotes ('...').
+
+# Complete Solution using three print() statements
+print("First Program - Python print function")
+print("It is declared like this :")
+print("print('what to print')")
+Approach 2: Using Escape Sequences (\' or \")
+If the outer and inner quotes use the same quote character, a backslash (\) placed immediately before the inner quote escapes its special delimiter meaning, instructing Python to treat it as a literal character.
+
+# Alternative Solution for Line 3 using an escape character
+print('print(\'what to print\')')
+4. Syntax & Quoting Rules Reference Table
+Scenario	Valid Python Syntax	Rendered Console Output
+Single quotes inside double quotes	print("print('what to print')")	print('what to print')
+Double quotes inside single quotes	print('print("what to print")')	print("what to print")
+Escaped single quotes	print('print(\'what to print\')')	print('what to print')
+Same quotes without escaping	print('print('what to print')')	SyntaxError (Code fails to execute)
+Python Programming · Lecture P_05 Notes
+Page 2 of 3
+5. Exam-Relevant Points & Common Pitfalls
+Case Sensitivity: Python is strictly case-sensitive. Writing Print() with an uppercase P raises a NameError: name 'Print' is not defined. Always use lowercase print().
+Parentheses Requirement: In Python 3, print is a function and strictly requires parentheses (). Omitting parentheses (e.g., print "Hello") raises a SyntaxError.
+Exact Character & Spacing Match: In automated coding tests and practical exams, output grading checks exact characters, capitalization, punctuation, and spaces (such as the space before the colon in It is declared like this :).
+Execution Flow: Python executes statements sequentially from top to bottom. Three separate print() statements naturally produce three separate lines without needing explicit newline characters.
+Quick Exam Takeaway
+Whenever a string literal needs to display single quotes ('), wrap the entire string in double quotes ("..."). Whenever a string needs to display double quotes ("), wrap the entire string in single quotes ('...').
