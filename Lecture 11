@@ -1,0 +1,220 @@
+Python Full Course – Lecture P_11
+Data Types in Python
+
+Instructor: Jenny's Lectures CS IT
+
+1. Introduction
+
+Data types tell us what kind of value a variable stores.
+
+Python automatically identifies the data type when we assign a value to a variable. We do not need to declare the type separately.
+
+2. Important Concepts
+Object: In Python, every value is treated as an object.
+Class: Data types like int, float, str and bool are classes.
+Dynamic Typing: Python automatically decides the data type based on the assigned value.
+type() Function: Used to check the data type of a variable.
+
+Example:
+
+python
+a = 10
+print(type(a))
+
+
+Output:
+
+text
+<class 'int'>
+
+3. Basic Data Types in Python
+
+Python has four important basic data types:
+
+1. Integer (int)
+
+Stores whole numbers without decimal points.
+
+Examples: 10, -5, 0, 100
+
+python
+a = 10
+print(type(a))
+
+
+2. Float (float)
+
+Stores numbers with decimal points.
+
+Examples: 10.5, 4.2, 0.11
+
+python
+a = 10.5
+print(type(a))
+
+
+3. String (str)
+
+Stores text or a sequence of characters inside single or double quotes.
+
+Examples: "Hello", 'Python', "123"
+
+python
+name = "Jenny"
+print(type(name))
+
+
+Important String Operations:
+
++ joins two strings.
+* repeats a string.
+\n moves text to a new line.
+\ is used for escape sequences.
+
+String Indexing: Each character has an index starting from 0.
+
+Example:
+
+python
+name = "Python"
+print(name[0])
+
+
+Output: P
+
+4. Boolean (bool)
+
+Stores only two values:
+
+True
+False
+
+Both must start with a capital letter.
+
+python
+a = 10
+b = 20
+print(a < b)
+
+
+Output: True
+
+4. Number Systems in Python
+
+Python supports different number systems:
+
+Number System	Prefix	Example
+Decimal	No prefix	10
+Binary	0b	0b10
+Octal	0o	0o123
+Hexadecimal	0x	0x123
+
+Important: All these values have the data type int.
+
+5. Important Code Examples
+
+Example 1: Adding Integer and Float
+
+python
+a = 123
+b = 10.1
+print(a + b)
+
+
+Output: 133.1
+
+Example 2: String Concatenation
+
+python
+print("123" + "1")
+
+
+Output: 1231
+
+Example 3: Integer Addition
+
+python
+print(123 + 1)
+
+
+Output: 124
+
+Example 4: String Repetition
+
+python
+print(3 * "Hello ")
+
+
+Output:
+
+text
+Hello Hello Hello
+
+
+Example 5: Boolean Comparison
+
+python
+a = 10
+b = 20
+print(a < b)
+
+
+Output: True
+
+6. Other Python Data Types
+
+Some other built-in data types are:
+
+list
+tuple
+range
+dict
+set
+complex
+
+These are covered in later lectures.
+
+7. Common Errors & Important Points
+type() displays the data type as <class 'int'>, <class 'str'>, etc.
+"123" is a string, but 123 is an integer.
+Adding an integer and a float gives a float.
+We cannot directly join a string and an integer using +. It causes a TypeError.
+String indexing starts from 0.
+Spaces are also counted as characters in string indexing.
+Python uses True and False, not true and false.
+Binary, octal and hexadecimal numbers are also integers.
+8. Important Exam & Viva Questions
+
+Q1. What are data types?
+
+Data types define the type of value stored in a variable.
+
+Q2. What is dynamic typing?
+
+Python automatically identifies the data type when a value is assigned to a variable.
+
+Q3. What is the use of type()?
+
+It is used to check the data type of a variable.
+
+Q4. What are the four basic data types?
+
+int, float, str and bool.
+
+Q5. What is string indexing?
+
+Accessing individual characters of a string using their index numbers, starting from 0.
+
+Q6. What are the two Boolean values?
+
+True and False.
+
+Q7. What is the difference between "10" and 10?
+
+"10" is a string, whereas 10 is an integer.
+
+Final Summary
+
+In this lecture, we learned about Python data types: Integer, Float, String and Boolean. We also learned about dynamic typing, the type() function, number systems, string indexing and common errors.
+
+Remember: Python automatically identifies the data type of a variable based on the value assigned to it.
