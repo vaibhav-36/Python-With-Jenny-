@@ -1,0 +1,196 @@
+Python Full Course – Lecture P_12
+Type Checking, Type Error & Type Conversion (Type Casting)
+
+Instructor: Jenny's Lectures CS IT
+
+1. Introduction
+
+In Python, every value has a data type. Sometimes we need to check or change the data type of a value.
+
+In this lecture, we learn:
+
+How to check data types using type().
+What is a TypeError.
+How to convert one data type into another.
+How to use int(), float(), str() and bool().
+2. Type Checking Using type()
+
+The type() function is used to check the data type of a variable.
+
+Example:
+
+python
+a = 10
+print(type(a))
+
+
+Output:
+
+text
+<class 'int'>
+
+3. What is TypeError?
+
+TypeError occurs when we perform an operation using incompatible data types.
+
+Example:
+
+python
+print("Age: " + 20)
+
+
+Error: TypeError
+
+Reason: Python cannot directly join a string and an integer using +.
+
+Another Example:
+
+python
+print(len(12345))
+
+
+Error: TypeError
+
+Reason: The len() function cannot directly calculate the length of an integer.
+
+4. Type Conversion and Type Casting
+
+Type conversion means changing one data type into another.
+
+There are two types:
+
+1. Implicit Type Conversion
+
+Python automatically changes the data type.
+
+Example:
+
+python
+a = 10
+b = 5.5
+print(a + b)
+
+
+Output: 15.5
+
+Here, Python automatically converts the integer into a float.
+
+2. Explicit Type Conversion (Type Casting)
+
+The programmer manually changes the data type using functions like int(), float(), str() and bool().
+
+5. Important Type Casting Functions
+Function	Use	Example
+int()	Converts to integer	int("10") → 10
+float()	Converts to float	float("10") → 10.0
+str()	Converts to string	str(10) → "10"
+bool()	Converts to True or False	bool(1) → True
+
+Important Points:
+
+int(10.9) gives 10 (removes decimal part).
+float(10) gives 10.0.
+int("Jenny") gives a ValueError.
+bool(0) gives False.
+bool(1) gives True.
+bool("") gives False.
+bool("0") gives True.
+6. Important Code Examples
+
+Example 1: Fixing TypeError Using str()
+
+python
+length = len("Jenny")
+print("Length is " + str(length))
+
+
+Output: Length is 5
+
+Example 2: input() Returns String
+
+python
+a = input("Enter first number: ")
+b = input("Enter second number: ")
+print(a + b)
+
+
+If inputs are 10 and 20:
+
+Output: 1020
+
+Reason: Both values are strings.
+
+Example 3: Converting Input into Integer
+
+python
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print(a + b)
+
+
+If inputs are 10 and 20:
+
+Output: 30
+
+Example 4: Converting String into Float
+
+python
+a = float("10.5")
+print(a)
+
+
+Output: 10.5
+
+7. TypeError vs ValueError
+TypeError	ValueError
+Wrong data type for an operation	Correct data type but invalid value
+Example: "Age" + 20	Example: int("Jenny")
+
+Remember:
+
+TypeError means the data type is not suitable.
+ValueError means the value cannot be converted or used correctly.
+8. Important Exam & Viva Questions
+
+Q1. What is type casting?
+
+Changing one data type into another manually.
+
+Q2. What is implicit type conversion?
+
+When Python automatically converts one data type into another.
+
+Q3. What is the use of str()?
+
+It converts a value into a string.
+
+Q4. What is the use of int()?
+
+It converts a valid value into an integer.
+
+Q5. What is the difference between TypeError and ValueError?
+
+TypeError occurs due to an unsuitable data type, while ValueError occurs when the data type is correct but the value is invalid.
+
+Q6. What is the output of int(9.99)?
+
+Output: 9 because Python removes the decimal part instead of rounding it.
+
+9. Important Points to Remember
+type() checks the data type.
+input() always returns a string.
+int() converts values into integers.
+float() converts values into decimal numbers.
+str() converts values into strings.
+bool() converts values into True or False.
+Type conversion can be automatic or manual.
+int(10.9) gives 10, not 11.
+TypeError means an unsuitable data type.
+ValueError means an invalid value.
+Final Summary
+
+In this lecture, we learned how to check data types using type() and convert data using int(), float(), str() and bool().
+
+We also learned the difference between TypeError and ValueError.
+
+Remember: Always check the data type before performing operations. Use type casting whenever you need to convert data from one type to another.
