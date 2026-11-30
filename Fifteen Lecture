@@ -1,0 +1,131 @@
+Python Full Course – Lecture P_15
+Assignment & Comparison Operators
+
+Instructor: Jenny's Lectures CS IT
+
+1. Assignment Operators
+
+Assignment operators are used to assign values to variables.
+
+The = operator stores a value in a variable.
+
+Types of Assignment Operators:
+
+Operator	Meaning	Example
+=	Assign	a = 5
++=	Add and assign	a += 2
+-=	Subtract and assign	a -= 2
+*=	Multiply and assign	a *= 2
+/=	Divide and assign	a /= 2
+//=	Floor divide and assign	a //= 2
+%=	Modulus and assign	a %= 2
+**=	Power and assign	a **= 2
+
+Example:
+
+python
+a = 5
+a += 2
+print(a)
+
+
+Output: 7
+
+Note: a += 2 means a = a + 2.
+
+2. Multiple Assignment
+
+Python allows us to assign values to multiple variables in one line.
+
+Example 1: Different Values
+
+python
+a, b, c = 5, 4, 7
+
+
+Example 2: Same Value
+
+python
+a = b = c = 10
+
+
+All three variables will have the value 10.
+
+3. Comparison (Relational) Operators
+
+Comparison operators are used to compare two values. They always return either True or False.
+
+Operator	Meaning	Example
+==	Equal to	5 == 5 → True
+!=	Not equal to	5 != 3 → True
+>	Greater than	5 > 3 → True
+<	Less than	5 < 3 → False
+>=	Greater than or equal to	5 >= 5 → True
+<=	Less than or equal to	5 <= 3 → False
+4. Practical Code Example
+python
+a, b = 4, 3
+
+c = a + b
+a += 2
+c += a
+
+print(c)
+
+
+Output: 13
+
+Comparison example:
+
+python
+x = 5
+
+print(x == 5)
+print(x != 5)
+print(x <= 5)
+
+
+Output:
+
+text
+True
+False
+True
+
+5. Important Exam Points
+= is used to assign a value.
+== is used to compare two values.
++= means add and assign.
+-= means subtract and assign.
+Python does not support ++ and --. Use a += 1 and a -= 1 instead.
+Comparison operators always return True or False.
+Do not put spaces inside operators like +=, == and !=.
+Assignment is done from right to left.
+Python uses capital True and False.
+6. Important Exam & Viva Questions
+
+Q1. What are assignment operators?
+
+Operators used to assign values to variables.
+
+Q2. What is the difference between = and ==?
+
+= assigns a value, while == compares two values.
+
+Q3. What are comparison operators?
+
+Operators used to compare two values and return True or False.
+
+Q4. Does Python support ++ and -- operators?
+
+No. Python uses += 1 and -= 1.
+
+Q5. What is multiple assignment?
+
+Assigning values to multiple variables in a single statement.
+
+Final Summary
+
+In this lecture, we learned about assignment operators, compound assignment operators, multiple assignment and comparison operators.
+
+Remember: = is for assigning values, and == is for comparing values.
