@@ -1,0 +1,568 @@
+Lecture Notes & Study Summary – Python Tutorials for Beginners (Lecture P_06)
+
+Topic: The print() Function & String Concatenation in Python
+Instructor: Jenny's Lectures CS IT (Jayanti Khatri Lamba)
+Main Topics: Printing Output, Escape Sequences, String Joining, and Common Errors
+
+Lecture Overview: This lecture explains how to display output using the print() function in Python. It also covers how to print text using single and double quotes, how to move text to a new line using \n, and how to join two or more strings using the + operator. It also explains common errors that beginners make while writing Python programs.
+
+1. Core Definitions & Key Concepts
+1.1 print() Function
+
+The print() function is a built-in Python function used to display text, numbers, and other values on the screen.
+
+By default, every print() statement moves the cursor to the next line after displaying the output.
+
+Example:
+
+python
+print("Hello World")
+
+
+Output:
+
+text
+Hello World
+
+1.2 String (str)
+
+A string is a collection of characters written inside single or double quotation marks.
+
+Python supports two types of quotation marks:
+
+Single quotes: 'Hello'
+Double quotes: "Hello"
+
+Anything written inside quotation marks is treated as text.
+
+Example:
+
+python
+print("Hello")
+print('Python')
+
+
+Output:
+
+text
+Hello
+Python
+
+1.3 String Concatenation
+
+String concatenation means joining two or more strings together to form a single string.
+
+In Python, we use the + operator to join strings.
+
+Example:
+
+python
+print("Hello" + "Jenny")
+
+
+Output:
+
+text
+HelloJenny
+
+
+Important: Python does not automatically add a space between two joined strings. We must add a space ourselves if required.
+
+1.4 Newline Escape Sequence (\n)
+
+The \n escape sequence is used to move text to the next line.
+
+It allows us to print multiple lines using a single print() statement.
+
+Example:
+
+python
+print("Hello\nWorld")
+
+
+Output:
+
+text
+Hello
+World
+
+
+Here, \n moves the word World to the next line.
+
+1.5 SyntaxError
+
+A SyntaxError occurs when we write Python code incorrectly.
+
+Common reasons include:
+
+Missing quotation marks.
+Missing parentheses.
+Incorrect use of quotation marks.
+1.6 IndentationError
+
+An IndentationError occurs when unnecessary or incorrect spaces are added at the beginning of a line.
+
+Python uses indentation to organise blocks of code. Unexpected spaces can cause an error.
+
+2. Detailed Explanation of Lecture Topics
+2.1 Using Quotes Inside the print() Function
+
+Python allows us to use both single and double quotation marks to write strings.
+
+Both of the following statements produce the same output.
+
+Example:
+
+python
+print("Hello World")
+print('Hello World')
+
+
+Output:
+
+text
+Hello World
+Hello World
+
+Using Different Quotes Together
+
+Sometimes we need to print quotation marks inside a string.
+
+In that case, we should use different types of quotation marks inside and outside the string.
+
+Correct Example 1:
+
+python
+print('print("what to print")')
+
+
+Output:
+
+text
+print("what to print")
+
+
+Correct Example 2:
+
+python
+print("print('what to print')")
+
+
+Output:
+
+text
+print('what to print')
+
+
+Incorrect Example:
+
+python
+print("print("what to print")")
+
+
+Error: SyntaxError – invalid syntax.
+
+Explanation: The same double quotes are used inside and outside the string. Python gets confused about where the string ends.
+
+Remember: Use single quotes outside and double quotes inside, or double quotes outside and single quotes inside.
+
+2.2 Printing Multiple Lines Using \n
+
+We can print multiple lines in two different ways.
+
+Method 1: Using Multiple print() Statements
+
+python
+print("Hello World")
+print("Hello World")
+print("Hello World")
+
+
+Output:
+
+text
+Hello World
+Hello World
+Hello World
+
+
+Method 2: Using \n in a Single print() Statement
+
+python
+print("Hello World\nHello World\nHello World")
+
+
+Output:
+
+text
+Hello World
+Hello World
+Hello World
+
+
+Both methods produce the same output.
+
+Important Point: If we add a space after \n, that space will also appear at the beginning of the next line.
+
+Example:
+
+python
+print("Hello\n World")
+
+
+Output:
+
+text
+Hello
+ World
+
+
+Notice that the second line starts with a space.
+
+2.3 String Concatenation Using the + Operator
+
+The + operator is used to join two or more strings.
+
+It joins the strings exactly as they are written. It does not automatically add spaces.
+
+Example 1: Without Space
+
+python
+print("Hello" + "Jenny")
+
+
+Output:
+
+text
+HelloJenny
+
+
+Example 2: Space Added After Hello
+
+python
+print("Hello " + "Jenny")
+
+
+Output:
+
+text
+Hello Jenny
+
+
+Example 3: Space Added Before Jenny
+
+python
+print("Hello" + " Jenny")
+
+
+Output:
+
+text
+Hello Jenny
+
+
+Example 4: Adding Space Separately
+
+python
+print("Hello" + " " + "Jenny")
+
+
+Output:
+
+text
+Hello Jenny
+
+
+Remember: To get a space between two joined strings, add a space inside one of the strings or join an extra space string using +.
+
+3. Common Errors in Python
+
+Beginners often make small mistakes while writing Python programs. The following are some common errors and their solutions.
+
+3.1 SyntaxError – Missing Closing Quote
+
+Incorrect Code:
+
+python
+print("Hello World)
+
+
+Reason: The closing double quotation mark is missing.
+
+Correct Code:
+
+python
+print("Hello World")
+
+3.2 SyntaxError – Mismatched Quotes
+
+Incorrect Code:
+
+python
+print("Hello')
+
+
+Reason: The opening double quote and closing single quote do not match.
+
+Correct Code:
+
+python
+print("Hello")
+
+3.3 IndentationError – Unexpected Spaces
+
+Incorrect Code:
+
+python
+    print("Hello")
+
+
+Reason: Unnecessary spaces are added at the beginning of the statement.
+
+Correct Code:
+
+python
+print("Hello")
+
+3.4 NameError – Incorrect Capitalisation or Missing Quotes
+
+Incorrect Example 1:
+
+python
+Print("Hello")
+
+
+Reason: Python is case-sensitive. The correct function name is print().
+
+Correct Code:
+
+python
+print("Hello")
+
+
+Incorrect Example 2:
+
+python
+print(Hello)
+
+
+Reason: Hello is written without quotation marks. Python treats it as a variable name.
+
+Correct Code:
+
+python
+print("Hello")
+
+4. Practice Exercise – String Manipulation & Debugging
+
+In this lecture, the instructor gives a practical exercise to test our understanding of the print() function, string concatenation, and newline escape sequences.
+
+Target Output
+
+We need to display the following text on the screen:
+
+text
+String Manipulation Exercise
+String Concatenation is done with "+" sign
+e.g. print("Hello" + "Jenny")
+New lines can be created with a backslash and n
+
+Solution Code
+python
+print("String Manipulation Exercise")
+print('String Concatenation is done with "+" sign')
+print('e.g. print("Hello" + "Jenny")')
+print("New lines can be created with a backslash and n")
+
+
+Explanation:
+
+The first statement prints the heading.
+The second statement prints the use of the + operator.
+The third statement displays an example of string concatenation.
+The fourth statement explains how to create new lines.
+Alternative Solution – Using a Single print() Statement
+
+We can also display all four lines using just one print() statement.
+
+python
+print("String Manipulation Exercise\nString Concatenation is done with \"+\" sign\ne.g. print(\"Hello\" + \"Jenny\")\nNew lines can be created with a backslash and n")
+
+
+Here, \n is used to move the text to the next line. The backslash is also used to print quotation marks inside the string.
+
+5. Exam & Viva Important Questions
+
+Students preparing for university exams, practical exams, and viva should understand the following questions.
+
+Q1. What is the print() function in Python?
+
+Answer: The print() function is a built-in Python function used to display text, numbers, and other values on the screen.
+
+Example:
+
+python
+print("Hello World")
+
+
+Output:
+
+text
+Hello World
+
+Q2. What is String Concatenation?
+
+Answer: String concatenation means joining two or more strings together using the + operator.
+
+Example:
+
+python
+print("Hello" + "Jenny")
+
+
+Output:
+
+text
+HelloJenny
+
+Q3. Does Python automatically add spaces during string concatenation?
+
+Answer: No. Python does not automatically add spaces when joining strings. We must add spaces manually.
+
+Example:
+
+python
+print("Hello " + "Jenny")
+
+
+Output:
+
+text
+Hello Jenny
+
+Q4. What is the use of \n in Python?
+
+Answer: \n is a newline escape sequence used to move text to the next line.
+
+Example:
+
+python
+print("Hello\nWorld")
+
+
+Output:
+
+text
+Hello
+World
+
+Q5. What is the difference between single quotes and double quotes?
+
+Answer: Both single and double quotes are used to create strings in Python. They work in the same way.
+
+Example:
+
+python
+print('Hello')
+print("Hello")
+
+
+Both statements produce the same output.
+
+Q6. What is the difference between + for numbers and + for strings?
+
+Answer: In Python, the + operator performs two different operations depending on the data type.
+
+With numbers, it performs addition.
+With strings, it joins the strings together.
+
+Example 1: Numeric Addition
+
+python
+print(5 + 3)
+
+
+Output:
+
+text
+8
+
+
+Example 2: String Concatenation
+
+python
+print("5" + "3")
+
+
+Output:
+
+text
+53
+
+Q7. What happens when we combine a string and an integer using +?
+
+Answer: Python gives a TypeError when we directly join a string and an integer using the + operator.
+
+Incorrect Code:
+
+python
+print("Age: " + 20)
+
+
+Correct Code:
+
+python
+print("Age: " + str(20))
+
+
+Output:
+
+text
+Age: 20
+
+
+Here, str() converts the integer into a string.
+
+Q8. What is the difference between SyntaxError and IndentationError?
+
+Answer:
+
+SyntaxError: Occurs when Python code does not follow the correct programming rules, such as missing quotation marks.
+IndentationError: Occurs when incorrect or unexpected spaces are used at the beginning of a line.
+Q9. Does print() automatically move the output to the next line?
+
+Answer: Yes. By default, every print() statement adds a newline at the end. Therefore, two separate print() statements display their output on different lines.
+
+6. Important Points to Remember
+print() is a built-in Python function used to display output.
+Strings are written inside single or double quotation marks.
+Both single and double quotes work in the same way.
+String concatenation means joining two or more strings.
+The + operator is used for string concatenation.
+Python does not automatically add spaces between joined strings.
+We must add spaces manually when required.
+\n is used to move text to the next line.
+The backslash (\) is used to write escape sequences.
+Every print() statement automatically moves to the next line by default.
+Python is case-sensitive.
+Always write print() in lowercase.
+Missing quotation marks can cause SyntaxError.
+Unexpected spaces can cause IndentationError.
+Writing text without quotation marks can cause NameError if it is not a defined variable.
+The + operator performs addition on numbers and concatenation on strings.
+We can use str() to convert a number into a string before joining it with other text.
+Final Summary
+
+In this lecture, we learned how to display output using the print() function and how to join strings using the + operator.
+
+We also learned how to use single and double quotation marks, print multiple lines using \n, and avoid common Python errors.
+
+The most important concepts are:
+
+print() is used to display output.
++ is used to join strings.
+\n is used to create a new line.
+Single and double quotes can both be used to create strings.
+Python does not automatically add spaces during string concatenation.
+
+Remember: Practise using print(), string concatenation, and escape sequences regularly. These are basic Python concepts that will be useful in almost every Python program.
