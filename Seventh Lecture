@@ -1,0 +1,493 @@
+Lecture Notes & Study Summary – Python Tutorials for Beginners (Lecture P_07)
+
+Topic: Input Function in Python – Taking User Input
+Instructor: Jenny's Lectures CS IT
+Main Topics: Built-in input() Function, Prompt Messages, User Input, and Nested Function Calls
+
+Lecture Overview: This lecture explains how to take input from users in Python using the built-in input() function. It teaches how to ask users questions, accept information through the keyboard, and display the entered information using the print() function. It also explains how to combine input() with string concatenation.
+
+1. Lecture Overview & Main Purpose
+
+In Python, sometimes we need information from users while a program is running.
+
+For example:
+
+Asking the user for their name.
+Asking the user for their age.
+Asking the user to enter their city.
+Asking the user to enter any message.
+
+For this purpose, Python provides a built-in function called input().
+
+The input() function allows users to enter information using the keyboard while the program is running.
+
+2. Important Definitions & Syntax
+2.1 input() Function
+
+The input() function is a built-in Python function used to take information from the user.
+
+When Python reaches the input() function:
+
+The program pauses.
+The user enters information using the keyboard.
+The user presses the Enter key.
+Python accepts the entered information and continues executing the program.
+
+Example:
+
+python
+input()
+
+
+This allows the user to enter something, but no message or instruction is displayed.
+
+2.2 Prompt Message
+
+A prompt message is a message displayed on the screen to tell the user what information they should enter.
+
+We can write this message inside the parentheses of the input() function.
+
+Example:
+
+python
+input("What is your name? ")
+
+
+Console:
+
+text
+What is your name? Rahul
+
+
+Here, the program asks the user to enter their name.
+
+Important: Adding a space after the question mark makes the input look cleaner because the user's answer does not stick directly to the question.
+
+2.3 Return Type of input()
+
+One of the most important rules of Python is that the input() function always returns the entered value as a string (str).
+
+It does not matter whether the user enters:
+
+Text: Rahul
+Numbers: 25
+Symbols: @#$
+
+Python treats all these inputs as strings by default.
+
+Example:
+
+python
+age = input("Enter your age: ")
+print(type(age))
+
+
+If the user enters 25, the output will be:
+
+text
+<class 'str'>
+
+
+Remember: Even if the user enters a number, input() returns it as a string.
+
+2.4 Nested Function Call
+
+A nested function call means using one function inside another function.
+
+In this lecture, we use input() inside print().
+
+Example:
+
+python
+print("Hello " + input("What is your name? "))
+
+
+Here:
+
+input() takes the user's name.
+print() displays the final greeting.
+3. Step-by-Step Execution of Nested Functions
+
+Consider the following Python statement:
+
+python
+print("Hey " + input("What is your name? ") + ", how are you?")
+
+
+Let's understand how Python executes this statement.
+
+Step 1: Python Executes input() First
+
+Python first executes the inner function:
+
+python
+input("What is your name? ")
+
+
+The following message appears:
+
+text
+What is your name?
+
+
+Step 2: User Enters Information
+
+Suppose the user enters:
+
+text
+Jenny
+
+
+Then presses Enter.
+
+Step 3: Python Receives the Input
+
+The input() function returns the entered name as a string.
+
+It is treated as:
+
+python
+"Jenny"
+
+
+Step 4: String Concatenation
+
+Python joins all the strings using the + operator.
+
+python
+"Hey " + "Jenny" + ", how are you?"
+
+
+Step 5: Final Output
+
+The print() function displays the final result.
+
+text
+Hey Jenny, how are you?
+
+
+Important: Python executes the inner function first. Therefore, input() runs before print().
+
+4. Worked Examples & Different Uses of input()
+Example 1: Using input() Without a Prompt
+
+Code:
+
+python
+input()
+
+
+Console:
+
+text
+|
+
+
+The program waits for the user to enter something.
+
+Explanation: This method works, but it is not user-friendly because no instruction is displayed.
+
+Example 2: Using input() With a Prompt Message
+
+Code:
+
+python
+input("What is your name? ")
+
+
+Console:
+
+text
+What is your name? Rahul
+
+
+Explanation: The program asks the user to enter their name.
+
+Example 3: Using input() Inside print()
+
+Code:
+
+python
+print("Hello " + input("What is your name? "))
+
+
+Console:
+
+text
+What is your name? Rahul
+Hello Rahul
+
+
+Explanation:
+
+First, the program asks for the user's name.
+Then, it joins "Hello " with the entered name.
+Finally, it displays the greeting.
+Example 4: Lecture Coding Exercise
+
+Code:
+
+python
+print("Hey " + input("What is your name? ") + ", how are you?")
+
+
+Console:
+
+text
+What is your name? Jenny
+Hey Jenny, how are you?
+
+
+Explanation: The program takes the user's name and displays a personalised greeting.
+
+Example 5: Storing User Input in a Variable
+
+We can also store the information entered by the user in a variable and use it later.
+
+Code:
+
+python
+name = input("What is your name? ")
+print("Hey " + name + ", how are you?")
+
+
+Console:
+
+text
+What is your name? Rahul
+Hey Rahul, how are you?
+
+
+Explanation:
+
+name is a variable.
+input() takes the user's name.
+The entered name is stored inside the name variable.
+We can use the variable whenever required.
+
+Important: Storing input in a variable is useful when we want to use the same information multiple times.
+
+5. Common Mistakes & Best Practices
+5.1 Missing Spaces During String Concatenation
+
+Incorrect Code:
+
+python
+print("Hey" + input("What is your name?") + ", how are you?")
+
+
+If the user enters Jenny, the output will be:
+
+text
+HeyJenny, how are you?
+
+
+Reason: There is no space after "Hey".
+
+Correct Code:
+
+python
+print("Hey " + input("What is your name? ") + ", how are you?")
+
+
+Output:
+
+text
+Hey Jenny, how are you?
+
+
+Remember: Always add spaces inside strings wherever required.
+
+5.2 Using input() Without a Prompt
+
+Code:
+
+python
+input()
+
+
+Problem: The program waits for input without displaying any message. The user may think that the program is not working.
+
+Better Method:
+
+python
+input("Enter your name: ")
+
+
+This clearly tells the user what to enter.
+
+5.3 Python 2 vs Python 3 input()
+
+In Python 3, the input() function always returns a string.
+
+In Python 2, a similar function called raw_input() was used to take string input.
+
+Important: For this course, we are using Python 3, so always use input() to take user input.
+
+5.4 Taking Numbers Using input()
+
+A common beginner mistake is assuming that numbers entered through input() are automatically treated as integers.
+
+Example:
+
+python
+a = input("Enter first number: ")
+b = input("Enter second number: ")
+
+print(a + b)
+
+
+If the user enters:
+
+text
+10
+20
+
+
+Output:
+
+text
+1020
+
+
+Reason: Both values are strings, so Python joins them instead of performing mathematical addition.
+
+Correct Method:
+
+python
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print(a + b)
+
+
+Output:
+
+text
+30
+
+
+Here, int() converts the entered values from strings into integers.
+
+6. Exam & Viva Important Questions
+Q1. What is the input() function in Python?
+
+Answer: The input() function is a built-in Python function used to take information from the user through the keyboard.
+
+Example:
+
+python
+name = input("Enter your name: ")
+print(name)
+
+Q2. What is a prompt message?
+
+Answer: A prompt message is a message displayed to the user to tell them what information they should enter.
+
+Example:
+
+python
+input("Enter your age: ")
+
+
+Here, "Enter your age: " is the prompt message.
+
+Q3. What is the return type of input()?
+
+Answer: The input() function always returns the entered value as a string (str), even if the user enters numbers.
+
+Example:
+
+python
+age = input("Enter your age: ")
+print(type(age))
+
+
+Output (if the user enters 20):
+
+text
+<class 'str'>
+
+Q4. What is a nested function call?
+
+Answer: A nested function call means calling one function inside another function.
+
+Example:
+
+python
+print("Hello " + input("Enter your name: "))
+
+
+Here, input() is used inside print().
+
+Q5. Which function executes first in print("Hi " + input("Enter name: "))?
+
+Answer: The input() function executes first because Python evaluates the inner expression before executing the outer print() function.
+
+Q6. Why does input() return numbers as strings?
+
+Answer: In Python 3, the input() function always reads the user's entry as text. Therefore, even numeric values are returned as strings.
+
+We can use int() to convert the input into an integer.
+
+Example:
+
+python
+age = int(input("Enter your age: "))
+
+Q7. What happens when we add two numbers entered using input() without type conversion?
+
+Answer: Python joins the values as strings instead of performing mathematical addition.
+
+Example:
+
+python
+a = input("Enter first number: ")
+b = input("Enter second number: ")
+print(a + b)
+
+
+If the user enters 10 and 20, the output will be:
+
+text
+1020
+
+Q8. How can we take input and display a personalised greeting?
+
+Answer:
+
+python
+name = input("Enter your name: ")
+print("Hello " + name + ", welcome to Python!")
+
+
+If the user enters Rahul, the output will be:
+
+text
+Hello Rahul, welcome to Python!
+
+7. Important Points to Remember
+input() is a built-in Python function used to take user input.
+The program pauses until the user enters information and presses Enter.
+A prompt message tells the user what information to enter.
+The prompt message is optional.
+input() always returns a string (str).
+Even numbers entered through input() are treated as strings.
+print() and input() can be used together.
+A nested function call means using one function inside another function.
+Python executes the inner function before the outer function.
+The + operator can join the input value with other strings.
+Add spaces inside strings wherever required.
+Use variables to store user input for later use.
+Use int() to convert string input into an integer.
+Without type conversion, adding "10" and "20" gives "1020", not 30.
+In Python 3, use input() to take user input.
+Final Summary
+
+In this lecture, we learned how to take information from users using the input() function in Python.
+
+We understood how to display prompt messages, store user input in variables, and combine input() with print() to create personalised messages.
+
+We also learned that the input() function always returns a string, even when the user enters numbers. To perform mathematical operations, we need to convert the input using functions such as int().
+
+Remember: input() is used to take information from the user, and print() is used to display information on the screen. These two functions are important for creating interactive Python programs.
