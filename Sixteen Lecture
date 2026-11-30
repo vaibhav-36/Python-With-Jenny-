@@ -1,0 +1,153 @@
+Python Full Course – Lecture P_16
+Logical Operators in Python
+
+Instructor: Jenny's Lectures CS IT
+
+1. Introduction
+
+Logical operators are used to combine two or more conditions or reverse a condition.
+
+Python has three logical operators:
+
+and
+or
+not
+
+They are mainly used in decision-making statements like if, else and loops.
+
+2. Types of Logical Operators
+
+1. AND Operator (and)
+
+Returns True only when both conditions are True.
+Otherwise, returns False.
+
+Example:
+
+python
+print(5 > 2 and 10 > 5)
+
+
+Output: True
+
+2. OR Operator (or)
+
+Returns True if at least one condition is True.
+Returns False only when both conditions are False.
+
+Example:
+
+python
+print(5 > 2 or 10 < 5)
+
+
+Output: True
+
+3. NOT Operator (not)
+
+Reverses the result.
+True becomes False.
+False becomes True.
+
+Example:
+
+python
+print(not True)
+
+
+Output: False
+
+3. Truth Table
+A	B	A and B	A or B
+True	True	True	True
+True	False	False	True
+False	True	False	True
+False	False	False	False
+
+NOT Operator:
+
+A	not A
+True	False
+False	True
+4. Practical Code Example
+python
+a = 5
+b = 4
+
+print(a > 2 and b < 6)
+print(a > 6 or b < 6)
+print(not (a > 6))
+
+
+Output:
+
+text
+True
+True
+True
+
+5. Short-Circuit Evaluation
+
+Short-circuit means Python stops checking conditions when the result is already known.
+
+AND: If the first condition is False, Python does not check the second condition.
+OR: If the first condition is True, Python does not check the second condition.
+6. Operator Precedence
+
+When multiple logical operators are used together, Python follows this order:
+
+not – Highest priority
+and
+or – Lowest priority
+
+Example:
+
+python
+print(True or False and False)
+
+
+Output: True
+
+Here, and is evaluated first.
+
+7. Important Points for Exams
+Python has three logical operators: and, or and not.
+All logical operators must be written in lowercase.
+and returns True only when both conditions are True.
+or returns True when at least one condition is True.
+not reverses the result.
+Logical operator priority is not, then and, then or.
+Python uses and, or, not, not &&, ||, !.
+Zero, empty strings and None behave like False in conditions.
+Non-zero numbers and non-empty strings behave like True.
+8. Important Exam & Viva Questions
+
+Q1. What are logical operators?
+
+Operators used to combine or reverse conditions.
+
+Q2. Name the three logical operators in Python.
+
+and, or and not.
+
+Q3. When does AND return True?
+
+When both conditions are True.
+
+Q4. When does OR return False?
+
+When both conditions are False.
+
+Q5. What is the use of NOT?
+
+It reverses True into False and False into True.
+
+Q6. What is short-circuit evaluation?
+
+When Python stops checking the remaining condition because the result is already known.
+
+Final Summary
+
+In this lecture, we learned about the three logical operators: and, or and not. We also learned truth tables, short-circuit evaluation and operator precedence.
+
+Remember: Learn the truth tables and the priority order of logical operators for exams and coding practice.
