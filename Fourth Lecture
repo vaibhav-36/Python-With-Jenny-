@@ -1,0 +1,391 @@
+Lecture Notes & Study Summary – Python Full Course (Lecture 4)
+
+
+Lecture Overview: This lecture teaches how to write and run your first Python program using PyCharm. It explains the print() function, how to display text on the screen, the use of single and double quotation marks, and common errors beginners make while writing Python code.
+
+1. Key Concepts & Program Execution
+
+Python has a simple programming structure. Unlike languages such as C, C++, and Java, Python does not require extra code like header files, class definitions, or a main() function to run a basic program.
+
+1.1 Simple Program Structure
+Python programs are executed from top to bottom.
+We can start writing code directly without creating a class or main function.
+Python requires fewer lines of code compared to many other programming languages.
+1.2 Creating a Python Program in PyCharm
+
+Follow these steps to create and run your first Python program:
+
+Open PyCharm.
+Create a new Python project.
+Create a new Python file, for example, first.py.
+Write your Python code inside the file.
+Click the green Run button or press Shift + F10.
+The output will appear in the console window.
+
+Important: Python files are saved with the .py extension.
+
+1.3 Case Sensitivity in Python
+
+Python is a case-sensitive programming language.
+
+This means uppercase and lowercase letters are treated differently.
+
+Correct Example:
+
+python
+print("Hello")
+
+
+Incorrect Example:
+
+python
+Print("Hello")
+
+
+The first example works correctly, but the second example gives a NameError because Print and print are different in Python.
+
+1.4 Automatic New Line in print()
+
+By default, the print() function moves the cursor to the next line after displaying the output.
+
+Example:
+
+python
+print("Hello")
+print("Welcome to Python")
+
+
+Output:
+
+text
+Hello
+Welcome to Python
+
+
+Each print() statement displays its output on a separate line because Python automatically adds a new line at the end.
+
+1.5 Indentation in Python
+
+Indentation means adding spaces at the beginning of a line of code.
+
+Python uses indentation to identify blocks of code.
+
+Unnecessary spaces at the beginning of a statement can cause an IndentationError.
+Statements at the top level should normally start from the first column.
+Proper indentation is important in Python programming.
+2. Important Definitions
+2.1 print() Function
+
+The print() function is a built-in Python function used to display text, numbers, and other values on the screen.
+
+Example:
+
+python
+print("Hello World")
+
+
+Output:
+
+text
+Hello World
+
+2.2 String Literal
+
+A string is a group of characters written inside quotation marks.
+
+Python allows us to use:
+
+Single quotes: 'Hello'
+Double quotes: "Hello"
+
+Both are used to create strings.
+
+Example:
+
+python
+print('Hello')
+print("Hello")
+
+
+Both statements produce the same output.
+
+2.3 Console (Standard Output)
+
+A console is the area where the output of a Python program is displayed.
+
+It also shows error messages when something goes wrong in the program.
+
+2.4 SyntaxError
+
+A SyntaxError occurs when we write Python code incorrectly according to Python's rules.
+
+Common reasons include:
+
+Missing quotation marks.
+Missing parentheses.
+Incorrect use of quotation marks.
+Writing invalid Python statements.
+2.5 IndentationError
+
+An IndentationError occurs when unnecessary or incorrect spaces are used at the beginning of a line.
+
+Example:
+
+python
+    print("Hello")
+
+
+If this statement is written with unexpected leading spaces at the top level, Python raises an IndentationError.
+
+3. Python Code Examples and Output
+
+The following examples explain how to use the print() function and identify common beginner mistakes.
+
+Example 1: Using Double Quotes
+
+Code:
+
+python
+print("Hello World...")
+
+
+Output:
+
+text
+Hello World...
+
+
+Explanation: Double quotes are used to define the text that we want to display.
+
+Example 2: Using Single Quotes
+
+Code:
+
+python
+print('Hello World...')
+
+
+Output:
+
+text
+Hello World...
+
+
+Explanation: Single quotes work in the same way as double quotes when creating strings.
+
+Example 3: Printing Multiple Lines
+
+Code:
+
+python
+print("First Program - Python print function")
+print("It is declared like this:")
+print("print('what to print')")
+
+
+Output:
+
+text
+First Program - Python print function
+It is declared like this:
+print('what to print')
+
+
+Explanation: Each print() statement displays its output on a separate line.
+
+Example 4: Missing Closing Quotation Mark
+
+Incorrect Code:
+
+python
+print("Hello)
+
+
+Error: SyntaxError – unterminated string literal.
+
+Explanation: The opening double quote is not closed. Every string must have matching quotation marks.
+
+Example 5: Extra Spaces at the Beginning
+
+Incorrect Code:
+
+python
+    print("Hello")
+
+
+Error: IndentationError – unexpected indent.
+
+Explanation: Unnecessary spaces are added before the statement. At the top level, the statement should start from the first column.
+
+Example 6: Using Capital P in print()
+
+Incorrect Code:
+
+python
+Print("Hello")
+
+
+Error: NameError – name 'Print' is not defined.
+
+Explanation: Python is case-sensitive. The correct function name is print() with a small p.
+
+4. Rules for Using Quotes Inside print()
+
+Sometimes we need to print text that already contains quotation marks.
+
+In this situation, we should use different types of quotation marks inside and outside the string.
+
+4.1 Correct Method
+
+Use double quotes outside and single quotes inside.
+
+Code:
+
+python
+print("print('what to print')")
+
+
+Output:
+
+text
+print('what to print')
+
+
+This works because the outside string uses double quotes and the inside text uses single quotes.
+
+4.2 Incorrect Method
+
+Using the same type of quotation marks inside and outside can create an error.
+
+Incorrect Code:
+
+python
+print("print("what to print")")
+
+
+Error: SyntaxError – invalid syntax.
+
+Explanation: Python thinks the string ends when it reaches the second double quote.
+
+Remember: Use different quotation marks inside and outside a string to avoid this problem.
+
+5. Exam, Lab & Viva Important Questions
+
+Students preparing for university exams, practical exams, and viva should understand the following questions.
+
+Q1. What is the print() function in Python?
+
+Answer: The print() function is a built-in Python function used to display text, numbers, and other values on the screen.
+
+Example:
+
+python
+print("Hello World")
+
+
+Output:
+
+text
+Hello World
+
+Q2. What is the difference between Python 2 and Python 3 print syntax?
+
+Answer:
+
+In Python 3, print() is a built-in function and parentheses are required.
+
+Python 3:
+
+python
+print("Hello")
+
+
+In Python 2, we could write:
+
+python
+print "Hello"
+
+
+However, this syntax is not valid in Python 3.
+
+Q3. What is the difference between single quotes and double quotes in Python?
+
+Answer:
+
+Python allows both single quotes and double quotes to create strings.
+
+Examples:
+
+python
+print('Hello')
+print("Hello")
+
+
+Both produce the same output.
+
+There is no separate character data type in Python like the char type in C or Java. A single character is also treated as a string.
+
+Q4. What is SyntaxError?
+
+Answer: SyntaxError occurs when we write code that does not follow Python's programming rules.
+
+Example:
+
+python
+print("Hello)
+
+
+This gives an error because the closing quotation mark is missing.
+
+Q5. What is IndentationError?
+
+Answer: IndentationError occurs when we use incorrect or unexpected spaces at the beginning of a line.
+
+Example:
+
+python
+    print("Hello")
+
+Q6. Why is Python called a case-sensitive language?
+
+Answer: Python is called case-sensitive because it treats uppercase and lowercase letters differently.
+
+For example:
+
+print() is correct.
+Print() is incorrect.
+PRINT() is also incorrect.
+Q7. What is the file extension of a Python program?
+
+Answer: The file extension of a Python program is .py.
+
+Example: first.py
+
+Q8. What happens when we use print() multiple times?
+
+Answer: Each print() statement displays its output on a new line by default because Python automatically adds a newline character (\n) at the end.
+
+6. Important Points to Remember
+Python programs execute from top to bottom.
+Python does not require a class or main() function for a basic program.
+The print() function is used to display output.
+Python is a case-sensitive language.
+Always write print() in lowercase.
+Both single quotes and double quotes can be used to create strings.
+Every opening quotation mark must have a matching closing quotation mark.
+The print() function automatically moves the output to the next line.
+Python uses indentation to organise blocks of code.
+Unnecessary spaces can cause an IndentationError.
+Missing quotation marks or incorrect syntax can cause a SyntaxError.
+Python 3 requires parentheses when using print().
+Python programs are saved with the .py extension.
+We can run programs in PyCharm using the Run button or Shift + F10.
+Final Summary
+
+In this lecture, we learned how to write and execute our first Python program using PyCharm.
+
+We understood the use of the print() function, how to display text on the screen, and how to use single and double quotation marks.
+
+We also learned about common beginner errors such as SyntaxError, IndentationError, and NameError.
+
+Remember: Always write print() in lowercase, use proper quotation marks, avoid unnecessary spaces, and practise writing small Python programs regularly. These basics will help you write correct Python code as you move towards advanced topics.
