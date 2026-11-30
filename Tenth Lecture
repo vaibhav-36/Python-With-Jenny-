@@ -1,0 +1,114 @@
+Python Full Course – Lecture P_10
+Variable Naming Rules in Python
+
+Instructor: Jenny's Lectures CS IT
+Topic: Variables, Identifiers, Naming Rules and Naming Conventions
+
+1. Introduction
+
+In Python, variables are used to store data. Every variable needs a name.
+
+We should use meaningful names like name, age, and roll_number instead of confusing names like a or x.
+
+Meaningful names make programs easier to read, understand and debug.
+
+2. Important Definitions
+Variable: A name used to store and access data.
+Identifier: The name given to a variable, function or class.
+Keyword: A reserved word that has a special meaning in Python. Example: class.
+Case Sensitivity: Python treats uppercase and lowercase letters as different.
+Naming Convention: A standard way of writing variable names.
+3. Rules for Naming Variables
+A variable name can contain letters (A–Z, a–z), numbers (0–9) and underscores (_).
+A variable name cannot start with a number.
+Spaces are not allowed in variable names.
+Special symbols like @, # and ? are not allowed.
+Python keywords like class cannot be used as variable names.
+Python is case-sensitive. For example, age and Age are different variables.
+A variable name can start with a letter or an underscore (_).
+4. Valid and Invalid Variable Names
+Variable Name	Valid/Invalid
+Id	Valid
+S1_name	Valid
+Roll_no	Valid
+_age	Valid
+1_age	Invalid
+Roll no	Invalid
+var a	Invalid
+class	Invalid
+"Age"	Invalid
+5. Types of Naming Conventions
+
+There are three common ways to write names containing multiple words.
+
+1. Snake Case: Words are separated by underscores.
+
+Example: my_variable_name
+
+2. Camel Case: The first word starts with a small letter, and the next words start with capital letters.
+
+Example: myVariableName
+
+3. Pascal Case: Every word starts with a capital letter.
+
+Example: MyVariableName
+
+6. Variable Assignment
+
+The = operator is used to assign a value to a variable.
+
+Examples:
+
+python
+a = 1
+_a = 1
+Var_a = 1
+
+
+All three statements are valid.
+
+But:
+
+python
+1 = a
+
+
+This is invalid because a number cannot be used on the left side of an assignment.
+
+7. Important Exam & Viva Questions
+
+Q1. What is a variable?
+
+A variable is a name used to store and access data.
+
+Q2. What is an identifier?
+
+An identifier is the name given to a variable, function or class.
+
+Q3. Why is 1_age invalid?
+
+Because a variable name cannot start with a number.
+
+Q4. Are age and Age the same?
+
+No. Python is case-sensitive, so they are different variables.
+
+Q5. Can we use Python keywords as variable names?
+
+No. Reserved keywords like class cannot be used as variable names.
+
+Q6. What are the three naming conventions?
+
+Snake Case
+Camel Case
+Pascal Case
+8. Important Points to Remember
+Variable names must start with a letter or underscore.
+Numbers are allowed after the first character.
+Spaces and special symbols are not allowed.
+Python keywords cannot be used as variable names.
+Python is case-sensitive.
+Always use meaningful variable names.
+Final Summary
+
+Variable naming rules help us write clean and understandable Python programs. Always follow the naming rules and use meaningful names for variables.
